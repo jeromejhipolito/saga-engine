@@ -1,0 +1,57 @@
+{
+  "name": "saga-engine-ts",
+  "version": "0.1.0",
+  "description": "Framework-agnostic orchestration-based saga engine for multi-step async workflows with step-level idempotency, compensating transactions, and crash recovery.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "type-check": "tsc --noEmit",
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "saga",
+    "saga-pattern",
+    "orchestration",
+    "distributed-transactions",
+    "compensating-transactions",
+    "idempotency",
+    "workflow",
+    "microservices",
+    "event-driven",
+    "typescript"
+  ],
+  "author": "Jerome Hipolito <jeromejhipolito@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeromejhipolito/saga-engine"
+  },
+  "homepage": "https://github.com/jeromejhipolito/saga-engine",
+  "bugs": {
+    "url": "https://github.com/jeromejhipolito/saga-engine/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
